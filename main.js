@@ -565,8 +565,7 @@ export default class Worktree extends View {
           .child(div().text_size(10.5).text_color(t.accent_foreground).child(item.remote)),
       ))
       .when(Boolean(where), (el) => el.child(div().flex_none().text_size(11).text_color(t.accent).child(space ? `in use · ${space.name}` : "in use")))
-      .when(Boolean(ahead), (el) => el.child(div().flex_none().text_size(11).text_color(t.dim).child(ahead)))
-      .when(item.at > 0, (el) => el.child(div().flex_none().text_size(11).text_color(t.dim).child(ago(item.at))));
+      .when(Boolean(ahead), (el) => el.child(div().flex_none().text_size(11).text_color(t.dim).child(ahead)));
   }
 
   renderNew(t) {
@@ -622,7 +621,7 @@ export default class Worktree extends View {
       .when(Boolean(this.branchError), (el) => el.child(div().text_color(t.blocked).child(this.branchError)))
       .when(Boolean(this.fetchError), (el) => el.child(div().text_color(t.blocked).child(this.fetchError)))
       .when(Boolean(this.error), (el) => el.child(div().text_color(t.blocked).child(this.error)))
-      .child(div().flex_1())
+      .when(!r, (el) => el.child(div().flex_1()))
       .child(
         h_flex()
           .justify_end()

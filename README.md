@@ -1,4 +1,4 @@
-# herdr-worktree-pro
+# herdr-sweettools
 
 Personal mods for [Herdr](https://herdr.dev), shared in the layout Herdr's gallery expects: each top-level folder is one installable piece with `mods/<name>/`, `keys.json`, `RECIPE.md` and `preview.png`.
 
@@ -15,13 +15,13 @@ Enhanced **New worktree** dialog: browse and fuzzy-filter branches, check out re
 Install (Herdr 0.1.20+):
 
 ```
-Read ~/.config/herdr-app/AGENTS.md, then add this mod: https://github.com/amazecc/herdr-worktree-pro/tree/main/worktree-pro
+Read ~/.config/herdr-app/AGENTS.md, then add this mod: https://github.com/amazecc/herdr-sweettools/tree/main/worktree-pro
 ```
 
 Once the repository is listed on herdr.dev/mods, the same command can use:
 
 ```
-Read ~/.config/herdr-app/AGENTS.md, then add this mod: herdr.dev/mods/amazecc/herdr-worktree-pro--worktree-pro
+Read ~/.config/herdr-app/AGENTS.md, then add this mod: herdr.dev/mods/amazecc/herdr-sweettools--worktree-pro
 ```
 
 What it adds:
@@ -55,7 +55,7 @@ another-mod/
 Its install command is then:
 
 ```
-Read ~/.config/herdr-app/AGENTS.md, then add this mod: https://github.com/amazecc/herdr-worktree-pro/tree/main/another-mod
+Read ~/.config/herdr-app/AGENTS.md, then add this mod: https://github.com/amazecc/herdr-sweettools/tree/main/another-mod
 ```
 
 After the repository is listed on herdr.dev/mods, the gallery names pieces `<owner>/<repo>--<folder>`. Keep the GitHub topic `herdr-mod` on this repository so new pieces are picked up.

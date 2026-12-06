@@ -1,0 +1,5 @@
+{
+  "global": {
+    "cmd-shift-n": { "command": "mod.open", "args": { "name": "worktree-pro" } }
+  }
+}

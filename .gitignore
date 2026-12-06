@@ -1,0 +1,4 @@
+# Herdr writes its type files into every mod folder it checks or runs.
+gpui-kit.d.ts
+herdr.d.ts
+jsconfig.json
